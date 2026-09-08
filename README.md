@@ -1,4 +1,4 @@
-# NOVA V1 ⌚
+# NOVA V1 ⌚[in development 08-09-2026]
 
 > **A DIY ESP32-based smartwatch built from the ground up.**
 
